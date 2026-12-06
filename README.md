@@ -77,7 +77,7 @@ To demonstrate the effectiveness of our method, our code is based on [ReGenNet](
 
 ### NTU RGB+D 120
 
-Since the license of NTU RGB+D 120 dataset does not allow us to distribute its data and annotations, we cannot release the processed NTU RGB+D 120 dataset publicly. If someone is interested at the processed data, please email [the author](liangxuy96 @gmail.com).
+Since the license of NTU RGB+D 120 dataset does not allow us to distribute its data and annotations, we cannot release the processed NTU RGB+D 120 dataset publicly. If someone is interested at the processed data, please email [the author](liangxuy96@gmail.com).
 
 ### Chi3D
 
