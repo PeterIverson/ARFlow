@@ -169,12 +169,17 @@ python -m eval.eval_cmdm --model PATH/TO/model_XXXX.pt --eval_mode full --rec_mo
 
 2. Calculate physical metrics
 
-   Install additional dependencies
+   Install additional dependencies [PyMesh](https://pymesh.readthedocs.io/en/latest/installation.html)
 
    ```
-   pip install pymesh
+   git clone https://github.com/PyMesh/PyMesh.git
+   cd PyMesh
+   git submodule update --init
+   export PYMESH_PATH=`pwd`
+   ./setup.py install
+   pip install trimesh
    ```
-
+   
    ```
    python -m render.volume --data_path PATH/TO/results.npy --num_person 2 --setting cmdm --body_model smplx
    ```
