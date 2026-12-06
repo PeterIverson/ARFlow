@@ -70,7 +70,7 @@ To demonstrate the effectiveness of our method, our code is based on [ReGenNet](
 
 ## 📦Pretrained Models and Required Files
 
-* You can download the pretrained models at [Hugging Face](https://huggingface.co/jskuba/ARFlow) and move them to `save` folder to reproduce the results.
+* You can download the pretrained models of the NTU dataset at [Hugging Face](https://huggingface.co/jskuba/ARFlow) and move them to `save` folder to reproduce the results.
 * You need to download the action recognition models at [Google drive](https://drive.google.com/drive/folders/1oi1LCNMz3bQoiOktUEeyZRVb6VXEFohP?usp=sharing) and move them to `recognition_training` for evaluation.
 * Download the SMPL neutral models from the [SMPL website](https://smpl.is.tue.mpg.de/) and the SMPL-X models from the [SMPL-X website](https://smpl-x.is.tue.mpg.de/) and then move them to `body_models/smpl` and `body_models/smplx`. We also provide a copy [here](https://drive.google.com/drive/folders/1OSLli1j7EBk79tvWk0Ep_adbCM20k8ZV?usp=sharing) for the convenience.
 
