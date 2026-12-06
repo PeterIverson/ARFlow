@@ -92,7 +92,7 @@ You can download the original dataset [here](https://tr3e.github.io/intergen-pag
 
 ## 🔄Training
 
-We provide the script to train the model of the `online` and `unconstrained` setting for human action-reaction synthesis on the `NTU120-AS` dataset. `--arch`, `--unconstrained`,`--dataset` can be customized for different settings and  `--dynamic` can be customized for different method.
+We provide the script to train the model of the `online` and `unconstrained` setting for human action-reaction synthesis on the `NTU120-AS` dataset. `--arch`, `--unconstrained`,`--dataset` can be customized for different settings and  `--dynamic` can be customized for different methods.
 
 * Training with 1 GPU:
 
@@ -149,7 +149,7 @@ python -m eval.eval_cmdm --model_path PATH/TO/model_XXXX.pt  --eval_mode full --
 If you want to use reprojection guidance method to incorporate various physical constraints (e.g. Body Penetration Loss), you can add  `--use_guidance` and design the loss function you want in the  `diffusion/condition_method.py` file.
 
 ```
-python -m eval.eval_cmdm --model PATH/TO/model_XXXX.pt --eval_mode full --rec_model_path PATH/TO/checkpoint_0100.pth.tar --use_ddim --timestep_respacing ddim5 --use_guidance
+python -m eval.eval_cmdm --model PATH/TO/model_XXXX.pt --eval_mode full --rec_model_path PATH/TO/checkpoint_0100.pth.tar --use_ddim --timestep_respacing ddim5 batch_size 32 --dynamic flow --use_guidance
 ```
 
 ###  Evaluation of Physical Metrics
@@ -157,13 +157,13 @@ python -m eval.eval_cmdm --model PATH/TO/model_XXXX.pt --eval_mode full --rec_mo
 1. Generate the samples, and the results will be saved to `results.npy`.
 
    ```
-   python -m sample.cgenerate --model_path PATH/TO/model_XXXX.pt --action_file assets/action_names_XXX.txt --num_repetitions 10 --dataset ntu --body_model smplx --num_person 2 --pose_rep rot6d --data_path PATH/TO/xsub.test.h5 --output_dir XXX --use_ddim --timestep_respacing ddim5 
+   python -m sample.cgenerate --model_path PATH/TO/model_XXXX.pt --action_file assets/action_names_XXX.txt --num_repetitions 10 --dataset ntu --body_model smplx --num_person 2 --pose_rep rot6d --data_path PATH/TO/xsub.test.h5 --output_dir XXX --use_ddim --timestep_respacing ddim5 batch_size 32 --dynamic flow
    ```
 
    If you want to use reprojection guidance method to incorporate various physical constraints (e.g. Body Penetration Loss), you can add  `--use_guidance` and design the loss function you want in the  `diffusion/condition_method.py` file.
 
    ```
-   python -m sample.cgenerate --model_path PATH/TO/model_XXXX.pt --action_file assets/action_names_XXX.txt --num_repetitions 10 --dataset ntu --body_model smplx --num_person 2 --pose_rep rot6d --data_path PATH/TO/xsub.test.h5 --output_dir XXX --use_ddim --timestep_respacing ddim5 --use_guidance
+   python -m sample.cgenerate --model_path PATH/TO/model_XXXX.pt --action_file assets/action_names_XXX.txt --num_repetitions 10 --dataset ntu --body_model smplx --num_person 2 --pose_rep rot6d --data_path PATH/TO/xsub.test.h5 --output_dir XXX --use_ddim --timestep_respacing ddim5 batch_size 32 --dynamic flow --use_guidance
    ```
 
 2. Calculate physical metrics
