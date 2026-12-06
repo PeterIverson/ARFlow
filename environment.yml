@@ -1,4 +1,4 @@
-name: regennet
+name: arflow
 channels:
   - pytorch
   - anaconda
