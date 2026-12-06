@@ -16,6 +16,7 @@ ARFlow enables 3D digital humans to interact with users in real-time. We propose
 <img src="assets/teaser.png" alt="teaser" width="100%">
 
 ## 📣News
+- [2026.12.07] We release the checkpoints.
 - [2026.12.06] We release the training, inference and evaluation code.
 - [2025.03.22] We release the paper and project page of ARFlow.
 
@@ -69,7 +70,7 @@ To demonstrate the effectiveness of our method, our code is based on [ReGenNet](
 
 ## 📦Pretrained Models and Required Files
 
-* You can download the pretrained models at [TODO]() and move them to `save` folder to reproduce the results.
+* You can download the pretrained models at [Hugging Face](https://huggingface.co/jskuba/ARFlow) and move them to `save` folder to reproduce the results.
 * You need to download the action recognition models at [Google drive](https://drive.google.com/drive/folders/1oi1LCNMz3bQoiOktUEeyZRVb6VXEFohP?usp=sharing) and move them to `recognition_training` for evaluation.
 * Download the SMPL neutral models from the [SMPL website](https://smpl.is.tue.mpg.de/) and the SMPL-X models from the [SMPL-X website](https://smpl-x.is.tue.mpg.de/) and then move them to `body_models/smpl` and `body_models/smplx`. We also provide a copy [here](https://drive.google.com/drive/folders/1OSLli1j7EBk79tvWk0Ep_adbCM20k8ZV?usp=sharing) for the convenience.
 
@@ -195,10 +196,6 @@ python -m eval.eval_cmdm --model PATH/TO/model_XXXX.pt --eval_mode full --rec_mo
    ```
    python -m render.crendermotion --data_path PATH/TO/results.npy --num_person 2 --setting cmdm --body_model smplx
    ```
-
-## TODO
-
-Release the checkpoints.
 
 ## License
 
